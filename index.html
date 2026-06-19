@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>RIKXEL | Premium Websites for Pool Builders</title>
+
+    <link rel="icon" type="image/png" href="assets/images/Rikxel-Only R.png" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#e2e2e2",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#00826f",
+              "surface-container": "#f0eee5",
+              "primary-container": "#fafafa",
+              "on-secondary-fixed-variant": "#474646",
+              "on-tertiary-fixed": "#00201a",
+              "surface-container-low": "#f6f4eb",
+              "surface-container-high": "#eae8e0",
+              "on-primary-fixed-variant": "#454747",
+              "secondary-fixed-dim": "#c9c6c5",
+              "on-primary-container": "#717373",
+              "surface-bright": "#fcf9f1",
+              "on-secondary-container": "#656464",
+              outline: "#747878",
+              primary: "#5d5f5f",
+              surface: "#fcf9f1",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#1c1c17",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#e5e2e1",
+              "outline-variant": "#c4c7c8",
+              "on-secondary-fixed": "#1c1b1b",
+              "on-error-container": "#93000a",
+              secondary: "#5f5e5e",
+              "tertiary-fixed": "#49fcdc",
+              "primary-fixed-dim": "#c6c6c7",
+              "secondary-container": "#e5e2e1",
+              "inverse-on-surface": "#f3f1e8",
+              "inverse-surface": "#31312b",
+              error: "#ba1a1a",
+              "surface-dim": "#dcdad2",
+              "on-primary-fixed": "#1a1c1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "tertiary-container": "#e9fff7",
+              "inverse-primary": "#c6c6c7",
+              "surface-variant": "#e5e2da",
+              "tertiary-fixed-dim": "#01dfc1",
+              "on-surface": "#1c1c17",
+              "on-error": "#ffffff",
+              background: "#fcf9f1",
+              "surface-container-highest": "#e5e2da",
+              tertiary: "#006b5b",
+              "error-container": "#ffdad6",
+              "surface-tint": "#5d5f5f",
+              "on-surface-variant": "#444748",
+              "rikxel-black": "#0A0A0A",
+              "rikxel-gray": "#888780",
+              "rikxel-bg": "#FAFAFA",
+              "rikxel-aqua": "#4DFFDF",
+              "rikxel-dark": "#0A0A0A",
+              "rikxel-dark-card": "#141414",
+              "rikxel-dark-border": "#2a2a2a",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              unit: "8px",
+              hairline: "0.5px",
+              "margin-desktop": "64px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "stats-lg": ["JetBrains Mono"],
+              "display-xl": ["Barlow Condensed"],
+              "body-md": ["Inter"],
+              "headline-lg": ["Barlow Condensed"],
+              "headline-lg-mobile": ["Barlow Condensed"],
+              "body-lg": ["Inter"],
+              "headline-md": ["Barlow Condensed"],
+              "display-xl-mobile": ["Barlow Condensed"],
+              "label-mono": ["JetBrains Mono"],
+            },
+            fontSize: {
+              "stats-lg": ["24px", { lineHeight: "32px", fontWeight: "400" }],
+              "display-xl": [
+                "120px",
+                {
+                  lineHeight: "110px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "800",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "1.65", fontWeight: "400" }],
+              "headline-lg": [
+                "64px",
+                {
+                  lineHeight: "64px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "800",
+                },
+              ],
+              "headline-lg-mobile": [
+                "40px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "800",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "1.65", fontWeight: "300" }],
+              "headline-md": [
+                "32px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "800",
+                },
+              ],
+              "display-xl-mobile": [
+                "64px",
+                {
+                  lineHeight: "60px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "800",
+                },
+              ],
+              "label-mono": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "500",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="assets/css/global.css" />
+
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body class="font-body-md text-body-md overflow-x-hidden">
+    <div id="orb" aria-hidden="true"><div id="orb-inner"></div></div>
+
+    <header
+      id="site-nav"
+      class="fixed top-0 left-0 w-full z-50 bg-primary-container border-b-[0.5px] border-outline-variant transition-all duration-500"
+    >
+      <div
+        class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1280px] mx-auto"
+      >
+        <a href="#" class="nav-logo block" style="line-height: 0">
+          <img
+            src="assets/images/Rikxel - Split.png"
+            alt="RIKXEL"
+            class="h-12 md:h-16 w-auto"
+          />
+        </a>
+        <nav class="hidden md:flex items-center gap-10">
+          <a
+            class="text-primary font-bold border-b-2 border-primary pb-1 font-label-mono text-label-mono uppercase tracking-widest"
+            href="#"
+            >Process</a
+          >
+          <a
+            class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-mono text-label-mono uppercase tracking-widest"
+            href="#work"
+            >Work</a
+          >
+          <a
+            class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-mono text-label-mono uppercase tracking-widest"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+        <button
+          id="nav-cta-btn"
+          class="nav-cta bg-rikxel-black text-white px-4 md:px-6 py-2.5 font-label-mono text-label-mono uppercase font-bold tracking-widest transition-all hover:opacity-90 active:scale-95 text-[10px] md:text-label-mono whitespace-nowrap"
+        >
+          <span class="hidden md:inline">Book a Call →</span
+          ><span class="md:hidden">Call →</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="mt-0 pt-24">
+      <section
+        class="hero-section relative min-h-[921px] flex flex-col justify-center items-start py-24 blueprint-grid border-t-[0.5px] border-outline-variant reveal"
+      >
+        <div id="hero-orb" aria-hidden="true">
+          <div id="hero-orb-inner"></div>
+        </div>
+        <div class="absolute top-8 left-[20px] md:left-[64px] z-10">
+          <span
+            class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+            >SECTION.02 · HERO</span
+          >
+        </div>
+        <div
+          class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto"
+        >
+          <div class="max-w-5xl mt-12">
+            <h1
+              class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl uppercase text-rikxel-black leading-tight"
+            >
+              YOUR WEBSITE IS <span class="block">COSTING YOU CLIENTS.</span>
+            </h1>
+            <p class="mt-8 font-body-lg text-body-lg text-secondary max-w-2xl">
+              We build websites for pool contractors who are serious about what
+              they charge and who they work with.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row gap-6">
+              <button
+                id="hero-cta-btn"
+                class="bg-rikxel-black text-white px-10 py-5 font-headline-md text-headline-md uppercase tracking-wider transition-all hover:bg-opacity-90"
+              >
+                Book a Strategy Call →
+              </button>
+              <div class="flex items-center gap-4 py-4 md:py-0">
+                <div class="w-12 h-[0.5px] bg-rikxel-gray"></div>
+                <span
+                  class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                  >EST. 2025 / PHASE 01</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="absolute bottom-12 left-0 w-full border-t-[0.5px] border-outline-variant pt-8 px-margin-mobile md:px-margin-desktop"
+        >
+          <div
+            class="flex flex-col md:flex-row justify-between items-center gap-4"
+          >
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-widest"
+              >Serving premium pool builders across the US</span
+            >
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase opacity-40"
+              >SCROLL TO EXPLORE ↓</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-24 px-margin-mobile md:px-margin-desktop border-t-[0.5px] border-outline-variant bg-white reveal"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="mb-16">
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+              >SECTION.03 · THE PROBLEM</span
+            >
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-px bg-outline-variant border-[0.5px] border-outline-variant"
+          >
+            <div class="bg-white p-10 flex flex-col min-h-[320px]">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray mb-12"
+                >INSIGHT.01</span
+              >
+              <h3 class="font-headline-md text-headline-md uppercase mb-4">
+                Homeowners google you before they call. What do they find?
+              </h3>
+              <p class="mt-auto font-body-md text-secondary">
+                A bad website loses the job before the conversation starts. Your
+                online presence is your first impression — and right now it's
+                costing you.
+              </p>
+            </div>
+            <div class="bg-white p-10 flex flex-col min-h-[320px]">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray mb-12"
+                >INSIGHT.02</span
+              >
+              <h3 class="font-headline-md text-headline-md uppercase mb-4">
+                Your competitors show up on Google. You don't.
+              </h3>
+              <p class="mt-auto font-body-md text-secondary">
+                A beautiful site nobody finds is just an expensive brochure. The
+                builders winning jobs in your market are winning them online
+                first.
+              </p>
+            </div>
+            <div class="bg-white p-10 flex flex-col min-h-[320px]">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray mb-12"
+                >INSIGHT.03</span
+              >
+              <h3 class="font-headline-md text-headline-md uppercase mb-4">
+                Every pool builder in your market looks the same online.
+              </h3>
+              <p class="mt-auto font-body-md text-secondary">
+                Same stock photos, same "free quote" button, same nothing. Your
+                design is your edge — and right now you're not using it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-32 px-margin-mobile md:px-margin-desktop bg-rikxel-bg reveal"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex justify-between items-end mb-20">
+            <div>
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+                >SECTION.04 · THE BLUEPRINT</span
+              >
+              <h2
+                class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase"
+              >
+                HOW WE BUILD.
+              </h2>
+            </div>
+            <div class="hidden md:block">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                >REF_ID: R-04.BLUEPRINT</span
+              >
+            </div>
+          </div>
+          <div class="relative">
+            <div class="ruled-line absolute top-0 left-0"></div>
+            <div class="grid grid-cols-1 md:grid-cols-4 pt-12 gap-12">
+              <div class="relative">
+                <span
+                  class="font-label-mono text-[10px] text-rikxel-gray absolute -top-16 left-0"
+                  >COORDINATE_A1</span
+                >
+                <div class="mb-4">
+                  <span
+                    class="font-headline-md text-headline-md text-rikxel-gray"
+                    >01</span
+                  >
+                  <h4 class="font-headline-md text-headline-md uppercase mt-1">
+                    STRATEGY
+                  </h4>
+                </div>
+                <p class="font-body-md text-secondary">
+                  Discovery call to define your ideal client, set the filter
+                  parameters, and map the qualifying journey.
+                </p>
+                <div
+                  class="mt-4 font-label-mono text-[10px] text-rikxel-gray italic"
+                >
+                  TARGET: Qualified Archetype
+                </div>
+              </div>
+              <div class="relative">
+                <span
+                  class="font-label-mono text-[10px] text-rikxel-gray absolute -top-16 left-0"
+                  >COORDINATE_B1</span
+                >
+                <div class="mb-4">
+                  <span
+                    class="font-headline-md text-headline-md text-rikxel-gray"
+                    >02</span
+                  >
+                  <h4 class="font-headline-md text-headline-md uppercase mt-1">
+                    CONTENT
+                  </h4>
+                </div>
+                <p class="font-body-md text-secondary">
+                  Copy and wireframe built around your work — approved by you
+                  before a single line of code is written.
+                </p>
+                <div
+                  class="mt-4 font-label-mono text-[10px] text-rikxel-gray italic"
+                >
+                  OUTPUT: Blueprint + Copy
+                </div>
+              </div>
+              <div class="relative">
+                <span
+                  class="font-label-mono text-[10px] text-rikxel-gray absolute -top-16 left-0"
+                  >COORDINATE_C1</span
+                >
+                <div class="mb-4">
+                  <span
+                    class="font-headline-md text-headline-md text-rikxel-gray"
+                    >03</span
+                  >
+                  <h4 class="font-headline-md text-headline-md uppercase mt-1">
+                    BUILD
+                  </h4>
+                </div>
+                <p class="font-body-md text-secondary">
+                  Custom site built from scratch — no templates. AI-assisted
+                  development for speed, without the generic output.
+                </p>
+                <div
+                  class="mt-4 font-label-mono text-[10px] text-rikxel-gray italic"
+                >
+                  STACK: SvelteKit + Sanity
+                </div>
+              </div>
+              <div class="relative">
+                <span
+                  class="font-label-mono text-[10px] text-rikxel-gray absolute -top-16 left-0"
+                  >COORDINATE_D1</span
+                >
+                <div class="mb-4">
+                  <span
+                    class="font-headline-md text-headline-md text-rikxel-gray"
+                    >04</span
+                  >
+                  <h4 class="font-headline-md text-headline-md uppercase mt-1">
+                    LAUNCH
+                  </h4>
+                </div>
+                <p class="font-body-md text-secondary">
+                  Pre-launch QA, technical SEO, and full handoff. You own
+                  everything — no lock-in, no monthly dependency.
+                </p>
+                <div
+                  class="mt-4 font-label-mono text-[10px] text-rikxel-gray italic"
+                >
+                  DELIVERY: 6–8 Weeks
+                </div>
+              </div>
+            </div>
+            <div class="ruled-line mt-24"></div>
+            <div class="mt-6 flex justify-between">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-rikxel-gray text-sm"
+                  >unfold_more</span
+                >
+                <span
+                  class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                  >7-phase delivery pipeline · 6–8 weeks</span
+                >
+              </div>
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                >VERSION.01-B</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-32 px-margin-mobile md:px-margin-desktop bg-white border-t-[0.5px] border-outline-variant overflow-hidden reveal"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="mb-16">
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+              >SECTION.05 · THE DIFFERENCE</span
+            >
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+            <div>
+              <h2
+                class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase leading-none"
+              >
+                WE DON'T BUILD <span class="block">FUNNELS.</span> WE BUILD
+                <span class="text-rikxel-gray">FILTERS.</span>
+              </h2>
+              <p class="mt-8 font-body-lg text-body-lg text-secondary max-w-md">
+                Traditional agencies optimise for traffic volume. We optimise
+                for lead quality. Budget-qualifying wizards, transparent pricing
+                signals, and technical depth that attracts serious buyers — and
+                repels everyone else.
+              </p>
+              <div class="mt-12 space-y-6">
+                <div class="flex items-start gap-4">
+                  <span class="font-label-mono text-rikxel-black font-bold"
+                    >01/</span
+                  >
+                  <p class="font-body-md">
+                    Budget filter built into the enquiry flow — no surprises on
+                    the call.
+                  </p>
+                </div>
+                <div class="flex items-start gap-4">
+                  <span class="font-label-mono text-rikxel-black font-bold"
+                    >02/</span
+                  >
+                  <p class="font-body-md">
+                    Technical depth and process transparency that earns trust
+                    before hello.
+                  </p>
+                </div>
+                <div class="flex items-start gap-4">
+                  <span class="font-label-mono text-rikxel-black font-bold"
+                    >03/</span
+                  >
+                  <p class="font-body-md">
+                    Sub-threshold budgets are redirected automatically. Your
+                    inbox only sees fits.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative bg-rikxel-bg p-8 border-[0.5px] border-outline-variant aspect-square flex flex-col items-center justify-center"
+            >
+              <div
+                class="w-full h-full border-[0.5px] border-dashed border-rikxel-gray flex flex-col justify-between p-8"
+              >
+                <div class="flex justify-between w-full h-full gap-8">
+                  <div class="flex-1 flex flex-col items-center gap-4">
+                    <div
+                      class="w-full flex-1 border-[0.5px] border-outline flex flex-col justify-center items-center gap-2 overflow-hidden bg-white/50"
+                    >
+                      <div
+                        class="w-16 h-16 border-[0.5px] border-rikxel-black flex items-center justify-center rotate-45 mb-4"
+                      >
+                        <span class="material-symbols-outlined -rotate-45"
+                          >group</span
+                        >
+                      </div>
+                      <div class="w-24 h-0.5 bg-rikxel-black"></div>
+                      <div class="w-20 h-0.5 bg-rikxel-gray/30"></div>
+                      <div class="w-16 h-0.5 bg-rikxel-gray/30"></div>
+                      <div
+                        class="mt-4 font-label-mono text-[10px] text-center px-4"
+                      >
+                        UNFILTERED NOISE (VOLUME)
+                      </div>
+                    </div>
+                    <span
+                      class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                      >STD. SITE</span
+                    >
+                  </div>
+                  <div class="flex-1 flex flex-col items-center gap-4">
+                    <div
+                      class="w-full flex-1 border-[0.5px] border-rikxel-black bg-white flex flex-col justify-center items-center relative overflow-hidden"
+                    >
+                      <div
+                        class="absolute inset-0 blueprint-grid opacity-10"
+                      ></div>
+                      <div
+                        class="w-12 h-12 border-[0.5px] border-rikxel-black flex items-center justify-center mb-2 z-10"
+                      >
+                        <span class="material-symbols-outlined"
+                          >filter_alt</span
+                        >
+                      </div>
+                      <div class="w-0.5 h-16 bg-rikxel-black z-10"></div>
+                      <div
+                        class="w-4 h-4 bg-rikxel-black rotate-45 mt-2 z-10"
+                      ></div>
+                      <div
+                        class="mt-4 font-label-mono text-[10px] text-rikxel-black font-bold z-10"
+                      >
+                        QUALIFIED LEADS ONLY
+                      </div>
+                    </div>
+                    <span
+                      class="font-label-mono text-label-mono text-rikxel-black font-bold uppercase"
+                      >RIKXEL SITE</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="absolute -bottom-4 -right-4 bg-rikxel-black text-white p-4 font-label-mono text-[10px] uppercase tracking-widest"
+              >
+                DIAGRAM_REF.05
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="dark-sentinel" style="height: 1px"></div>
+
+      <section
+        id="work"
+        class="dark-section py-32 px-margin-mobile md:px-margin-desktop border-t border-rikxel-dark-border reveal"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex justify-between items-end mb-20">
+            <div>
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+                >SECTION.06 · WORK</span
+              >
+              <h2
+                class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-white"
+              >
+                RECENT PROJECTS.
+              </h2>
+            </div>
+            <span
+              class="hidden md:block font-label-mono text-label-mono text-rikxel-gray uppercase"
+              >STATUS: BUILDING</span
+            >
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-px"
+            style="background: #2a2a2a; border: 0.5px solid #2a2a2a"
+          >
+            <div class="dark-card p-10 flex flex-col min-h-[400px]">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray mb-6"
+                >PROJECT.01 · REDACTED</span
+              >
+              <div
+                class="flex-1 flex flex-col items-center justify-center gap-4 border border-dashed"
+                style="border-color: #2a2a2a"
+              >
+                <span class="bee-anim text-3xl" style="filter: grayscale(0.3)"
+                  >🐝</span
+                >
+                <p
+                  class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest text-center"
+                >
+                  Nothing to see here.
+                </p>
+                <p class="font-label-mono text-[10px]" style="color: #333">
+                  ETA: First client
+                </p>
+              </div>
+            </div>
+            <div class="dark-card p-10 flex flex-col min-h-[400px]">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray mb-6"
+                >PROJECT.02 · REDACTED</span
+              >
+              <div
+                class="flex-1 flex flex-col items-center justify-center gap-4 border border-dashed"
+                style="border-color: #2a2a2a"
+              >
+                <span
+                  class="bee-anim text-3xl"
+                  style="animation-delay: 0.6s; filter: grayscale(0.3)"
+                  >🐝</span
+                >
+                <p
+                  class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest text-center"
+                >
+                  Bees are building it.
+                </p>
+                <p class="font-label-mono text-[10px]" style="color: #333">
+                  ETA: Soon
+                </p>
+              </div>
+            </div>
+            <div class="dark-card p-10 flex flex-col min-h-[400px]">
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-label-mono text-label-mono text-rikxel-gray"
+                  >CONCEPT.01 · REDESIGN</span
+                >
+                <span
+                  class="font-label-mono text-[10px] px-2 py-1"
+                  style="border: 0.5px solid #3a3a3a; color: #666"
+                  >NOT A CLIENT</span
+                >
+              </div>
+              <div
+                class="flex-1 flex flex-col items-center justify-center gap-4 border border-dashed"
+                style="border-color: #2a2a2a"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  style="color: #444; font-size: 40px"
+                  >desktop_windows</span
+                >
+                <p
+                  class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest text-center"
+                >
+                  Concept redesign
+                </p>
+                <p
+                  class="font-label-mono text-[10px] text-center px-4"
+                  style="color: #444"
+                >
+                  This is what we'd build — shown to demonstrate capability
+                  before first client ships.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="dark-section py-32 px-margin-mobile md:px-margin-desktop border-t reveal"
+        style="border-color: #1a1a1a"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="mb-16">
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+              >SECTION.07 · TESTIMONIALS</span
+            >
+            <h2
+              class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-white"
+            >
+              WHAT CLIENTS SAY.
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="p-8 border border-dashed"
+              style="
+                border-color: #2a2a2a;
+                min-height: 220px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+              "
+            >
+              <span
+                class="bee-anim text-2xl"
+                style="animation-delay: 0.3s; opacity: 0.5"
+                >🐝</span
+              >
+              <p
+                class="font-label-mono text-[10px] text-center"
+                style="color: #333"
+              >
+                TESTIMONIAL.01 · PENDING
+              </p>
+            </div>
+            <div
+              class="p-8 border border-dashed"
+              style="
+                border-color: #2a2a2a;
+                min-height: 220px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+              "
+            >
+              <span
+                class="bee-anim text-2xl"
+                style="animation-delay: 0.9s; opacity: 0.5"
+                >🐝</span
+              >
+              <p
+                class="font-label-mono text-[10px] text-center"
+                style="color: #333"
+              >
+                TESTIMONIAL.02 · PENDING
+              </p>
+            </div>
+            <div
+              class="p-8 border border-dashed"
+              style="
+                border-color: #2a2a2a;
+                min-height: 220px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+              "
+            >
+              <span
+                class="bee-anim text-2xl"
+                style="animation-delay: 1.5s; opacity: 0.5"
+                >🐝</span
+              >
+              <p
+                class="font-label-mono text-[10px] text-center"
+                style="color: #333"
+              >
+                TESTIMONIAL.03 · PENDING
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="dark-section py-32 px-margin-mobile md:px-margin-desktop border-t reveal"
+        style="border-color: #1a1a1a"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex justify-between items-end mb-20">
+            <div>
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+                >SECTION.08 · THE OFFER</span
+              >
+              <h2
+                class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-white"
+              >
+                TWO TYPES OF<br />POOL BUILDER.
+              </h2>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div
+              class="tier-card featured p-10 flex flex-col"
+              style="
+                background: #0d0d0d;
+                border: 1px solid #4dffdf;
+                min-height: 580px;
+              "
+            >
+              <div class="flex items-start justify-between mb-12">
+                <div>
+                  <span class="font-label-mono text-label-mono text-rikxel-gray"
+                    >TIER.01</span
+                  >
+                  <h3
+                    class="mt-2 font-headline-md text-headline-md uppercase text-white"
+                  >
+                    FOR THE ESTABLISHED<br />BUILDER
+                  </h3>
+                </div>
+                <span
+                  class="font-label-mono text-[10px] px-3 py-1.5"
+                  style="border: 0.5px solid #4dffdf; color: #4dffdf"
+                  >PRIMARY</span
+                >
+              </div>
+              <div class="space-y-4 mb-12">
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    You have $1M+ revenue and a waitlist. You don't need more
+                    leads — you need to stop wasting time on the wrong ones.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    You want a site that pre-qualifies visitors, signals your
+                    calibre, and only lets serious buyers through.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    Budget qualifier, waitlist sequence, full custom build —
+                    delivered once. No retainers, no lock-in.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <div class="ruled-line mb-8" style="background: #2a2a2a"></div>
+                <div class="flex items-end justify-between mb-8">
+                  <div>
+                    <span
+                      class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                      >Investment</span
+                    >
+                    <div
+                      class="font-headline-lg text-headline-lg text-white mt-1"
+                    >
+                      $10,000+
+                    </div>
+                  </div>
+                  <span
+                    class="font-label-mono text-[10px] text-rikxel-gray"
+                    id="tier-1-anchor"
+                    >One-time project</span
+                  >
+                </div>
+                <button
+                  class="tier-cta-action-btn"
+                  style="
+                    background: #4dffdf;
+                    color: #0a0a0a;
+                    width: 100%;
+                    padding: 18px;
+                    font-family: &quot;Barlow Condensed&quot;, sans-serif;
+                    font-weight: 800;
+                    font-size: 18px;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                    cursor: pointer;
+                    border: none;
+                    transition: opacity 200ms;
+                  "
+                  onmouseover="this.style.opacity = '0.9'"
+                  onmouseout="this.style.opacity = '1'"
+                >
+                  BOOK A STRATEGY CALL →
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="tier-card p-10 flex flex-col"
+              style="
+                background: #0d0d0d;
+                border: 0.5px solid #2a2a2a;
+                min-height: 580px;
+              "
+            >
+              <div class="flex items-start justify-between mb-12">
+                <div>
+                  <span class="font-label-mono text-label-mono text-rikxel-gray"
+                    >TIER.02</span
+                  >
+                  <h3
+                    class="mt-2 font-headline-md text-headline-md uppercase text-white"
+                  >
+                    FOR THE BUILDER<br />BUILDING MOMENTUM
+                  </h3>
+                </div>
+                <span
+                  class="font-label-mono text-[10px] px-3 py-1.5"
+                  style="border: 0.5px solid #3a3a3a; color: #666"
+                  >SECONDARY</span
+                >
+              </div>
+              <div class="space-y-4 mb-12">
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    You're 2–5 years in, under $1M, and your site isn't doing
+                    the job — it's either non-existent or embarrassing.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    You need both lead generation and credibility — a site that
+                    sells your calibre while you're still building it.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-rikxel-gray font-label-mono mt-0.5">+</span>
+                  <p class="font-body-md" style="color: #aaa">
+                    Same blueprint methodology, right-sized scope. A foundation
+                    you grow into.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <div class="ruled-line mb-8" style="background: #2a2a2a"></div>
+                <div class="flex items-end justify-between mb-8">
+                  <div>
+                    <span
+                      class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                      >Investment</span
+                    >
+                    <div
+                      class="font-headline-lg text-headline-lg text-white mt-1"
+                    >
+                      $3,000+
+                    </div>
+                  </div>
+                  <span class="font-label-mono text-[10px] text-rikxel-gray"
+                    >One-time project</span
+                  >
+                </div>
+                <button
+                  class="tier-cta-action-btn"
+                  style="
+                    background: transparent;
+                    color: #fafafa;
+                    width: 100%;
+                    padding: 18px;
+                    font-family: &quot;Barlow Condensed&quot;, sans-serif;
+                    font-weight: 800;
+                    font-size: 18px;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                    cursor: pointer;
+                    border: 0.5px solid #4a4a4a;
+                    transition: border-color 200ms;
+                  "
+                  onmouseover="this.style.borderColor = '#888'"
+                  onmouseout="this.style.borderColor = '#4a4a4a'"
+                >
+                  BOOK A STRATEGY CALL →
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8 flex items-center gap-4">
+            <div class="w-8 h-[0.5px]" style="background: #2a2a2a"></div>
+            <p class="font-label-mono text-[10px] text-rikxel-gray uppercase">
+              50% deposit to start · 50% before launch · You own everything · No
+              retainers
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="dark-section py-32 px-margin-mobile md:px-margin-desktop border-t reveal"
+        style="border-color: #1a1a1a"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="mb-16">
+            <span
+              class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+              >SECTION.09 · FAQ</span
+            >
+            <h2
+              class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-white"
+            >
+              HONEST ANSWERS.
+            </h2>
+          </div>
+          <div class="max-w-3xl" id="faq-list">
+            <div class="faq-item border-t" style="border-color: #2a2a2a">
+              <button
+                class="faq-trigger w-full flex items-start justify-between gap-8 py-8 text-left"
+              >
+                <span
+                  class="font-headline-md text-headline-md uppercase text-white"
+                  style="font-size: 22px; line-height: 1.2"
+                  >Why is this so expensive?</span
+                >
+                <span
+                  class="faq-chevron material-symbols-outlined text-rikxel-gray mt-1 flex-shrink-0"
+                  >expand_more</span
+                >
+              </button>
+              <div class="faq-body">
+                <p class="font-body-md pb-8" style="color: #888">
+                  You're not paying for a website. You're paying for a business
+                  asset that pre-qualifies your leads and protects your time. If
+                  one qualified $80k project comes through instead of four $20k
+                  tire-kicker consultations, the site pays for itself on the
+                  first enquiry.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item border-t" style="border-color: #2a2a2a">
+              <button
+                class="faq-trigger w-full flex items-start justify-between gap-8 py-8 text-left"
+              >
+                <span
+                  class="font-headline-md text-headline-md uppercase text-white"
+                  style="font-size: 22px; line-height: 1.2"
+                  >You have no case studies. Why should I trust you?</span
+                >
+                <span
+                  class="faq-chevron material-symbols-outlined text-rikxel-gray mt-1 flex-shrink-0"
+                  >expand_more</span
+                >
+              </button>
+              <div class="faq-body">
+                <p class="font-body-md pb-8" style="color: #888">
+                  That's a fair question. The first client gets the founding
+                  rate: lower investment in exchange for a case study and
+                  testimonial. You'd be getting a full-scope premium site at a
+                  fraction of the eventual price, with full transparency about
+                  exactly what I'm building and why. The blueprint methodology
+                  is already documented — you can evaluate the thinking before
+                  you commit.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item border-t" style="border-color: #2a2a2a">
+              <button
+                class="faq-trigger w-full flex items-start justify-between gap-8 py-8 text-left"
+              >
+                <span
+                  class="font-headline-md text-headline-md uppercase text-white"
+                  style="font-size: 22px; line-height: 1.2"
+                  >How long does it take?</span
+                >
+                <span
+                  class="faq-chevron material-symbols-outlined text-rikxel-gray mt-1 flex-shrink-0"
+                  >expand_more</span
+                >
+              </button>
+              <div class="faq-body">
+                <p class="font-body-md pb-8" style="color: #888">
+                  6–8 weeks from contract to launch. Week 1: onboarding. Week 2:
+                  strategy and content. Weeks 3–4: design. Weeks 5–6:
+                  development. Week 7: SEO and QA. Week 8: launch and handoff.
+                  The timeline holds if content is delivered on time — the
+                  contract includes an inactivity clause to protect both
+                  parties.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item border-t" style="border-color: #2a2a2a">
+              <button
+                class="faq-trigger w-full flex items-start justify-between gap-8 py-8 text-left"
+              >
+                <span
+                  class="font-headline-md text-headline-md uppercase text-white"
+                  style="font-size: 22px; line-height: 1.2"
+                  >What happens after launch — do I need to pay monthly?</span
+                >
+                <span
+                  class="faq-chevron material-symbols-outlined text-rikxel-gray mt-1 flex-shrink-0"
+                  >expand_more</span
+                >
+              </button>
+              <div class="faq-body">
+                <p class="font-body-md pb-8" style="color: #888">
+                  No. You own the site outright — code, domain, CMS, everything.
+                  Hosting on Cloudflare Pages is free. The CMS (Sanity.io) is
+                  free at your usage level. There's no monthly retainer. If you
+                  want ongoing support later, that's a separate conversation —
+                  but it's never required.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="faq-item border-t border-b"
+              style="border-color: #2a2a2a"
+            >
+              <button
+                class="faq-trigger w-full flex items-start justify-between gap-8 py-8 text-left"
+              >
+                <span
+                  class="font-headline-md text-headline-md uppercase text-white"
+                  style="font-size: 22px; line-height: 1.2"
+                  >What if I don't like the design?</span
+                >
+                <span
+                  class="faq-chevron material-symbols-outlined text-rikxel-gray mt-1 flex-shrink-0"
+                  >expand_more</span
+                >
+              </button>
+              <div class="faq-body">
+                <p class="font-body-md pb-8" style="color: #888">
+                  The blueprint process exists to prevent this. You approve the
+                  wireframe and copy before a single line of code is written.
+                  The contract includes defined revision rounds at each phase.
+                  We're not guessing at what you want — we're building from an
+                  agreed specification.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="dark-section py-32 px-margin-mobile md:px-margin-desktop border-t reveal"
+        style="border-color: #1a1a1a"
+      >
+        <div class="max-w-[1280px] mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+            <div>
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-[0.2em]"
+                >SECTION.10 · START THE CONVERSATION</span
+              >
+              <h2
+                class="mt-4 font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-white leading-none"
+              >
+                LET'S SEE<br />IF WE'RE<br />A FIT.
+              </h2>
+              <p
+                class="mt-8 font-body-lg text-body-lg max-w-sm"
+                style="color: #666"
+              >
+                Not a quote request. Not a sales call. A 30-minute conversation
+                to see whether your situation is one we can genuinely improve.
+              </p>
+              <div class="mt-12 space-y-4">
+                <div class="flex items-center gap-4">
+                  <span class="font-label-mono text-[10px] text-rikxel-gray"
+                    >→</span
+                  >
+                  <span
+                    class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                    >Response within 24 hours</span
+                  >
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="font-label-mono text-[10px] text-rikxel-gray"
+                    >→</span
+                  >
+                  <span
+                    class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                    >No obligation</span
+                  >
+                </div>
+                <div class="flex items-center gap-4">
+                  <span class="font-label-mono text-[10px] text-rikxel-gray"
+                    >→</span
+                  >
+                  <span
+                    class="font-label-mono text-label-mono text-rikxel-gray uppercase"
+                    >Proposal delivered live on the call</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <form id="contact-form">
+                <div class="space-y-10">
+                  <div>
+                    <label
+                      class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest block mb-3"
+                      >Your Name</label
+                    >
+                    <input
+                      type="text"
+                      name="name"
+                      required
+                      placeholder="Full Name"
+                      class="form-input"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest block mb-3"
+                      >Company Name</label
+                    >
+                    <input
+                      type="text"
+                      name="company"
+                      required
+                      placeholder="Your Pool Co."
+                      class="form-input"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest block mb-3"
+                      >Annual Revenue (approx.)</label
+                    >
+                    <select name="revenue" required class="form-select">
+                      <option value="" disabled selected>SELECT RANGE ▾</option>
+                      <option value="under-250k">Under $250k</option>
+                      <option value="250k-500k">$250k – $500k</option>
+                      <option value="500k-1m">$500k – $1M</option>
+                      <option value="1m-3m">$1M – $3M</option>
+                      <option value="3m+">$3M+</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label
+                      class="font-label-mono text-[10px] text-rikxel-gray uppercase tracking-widest block mb-3"
+                      >Biggest Website Frustration</label
+                    >
+                    <textarea
+                      name="frustration"
+                      required
+                      rows="3"
+                      placeholder="What's the one thing your site is failing to do?"
+                      class="form-textarea"
+                    ></textarea>
+                  </div>
+                  <div>
+                    <button
+                      type="submit"
+                      id="submit-btn"
+                      style="
+                        background: #4dffdf;
+                        color: #0a0a0a;
+                        width: 100%;
+                        padding: 20px;
+                        font-family: &quot;Barlow Condensed&quot;, sans-serif;
+                        font-weight: 800;
+                        font-size: 20px;
+                        letter-spacing: 0.08em;
+                        text-transform: uppercase;
+                        cursor: pointer;
+                        border: none;
+                        transition: opacity 200ms;
+                      "
+                      onmouseover="this.style.opacity = '0.88'"
+                      onmouseout="this.style.opacity = '1'"
+                    >
+                      SEND →
+                    </button>
+                    <div
+                      id="form-success"
+                      style="
+                        display: none;
+                        padding: 20px;
+                        border: 0.5px solid #4dffdf;
+                        margin-top: 12px;
+                        text-align: center;
+                      "
+                    >
+                      <p
+                        class="font-label-mono text-label-mono"
+                        style="color: #4dffdf"
+                      >
+                        MESSAGE RECEIVED. We'll be in touch within 24 hours.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer
+        class="dark-section w-full py-24 border-t"
+        style="border-color: #1a1a1a"
+      >
+        <div
+          class="flex flex-col md:flex-row justify-between items-start md:items-center px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto gap-12"
+        >
+          <div>
+            <img
+              src="assets/images/Rikxel - Split.png"
+              alt="RIKXEL"
+              class="h-20 w-auto mb-4"
+              style="filter: invert(1)"
+            />
+            <p class="font-body-md max-w-xs" style="color: #555">
+              Where premium pools meet premium presence.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-24">
+            <div class="flex flex-col gap-4">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-widest mb-2"
+                >Navigate</span
+              >
+              <a
+                class="hover:underline decoration-[0.5px] transition-all duration-200 font-label-mono text-label-mono uppercase"
+                style="color: #555"
+                href="#"
+                >Process</a
+              >
+              <a
+                class="hover:underline decoration-[0.5px] transition-all duration-200 font-label-mono text-label-mono uppercase"
+                style="color: #555"
+                href="#work"
+                >Work</a
+              >
+              <a
+                class="hover:underline decoration-[0.5px] transition-all duration-200 font-label-mono text-label-mono uppercase"
+                style="color: #555"
+                href="#contact"
+                >Contact</a
+              >
+            </div>
+            <div class="flex flex-col gap-4">
+              <span
+                class="font-label-mono text-label-mono text-rikxel-gray uppercase tracking-widest mb-2"
+                >Legal</span
+              >
+              <a
+                class="hover:underline decoration-[0.5px] transition-all duration-200 font-label-mono text-label-mono uppercase"
+                style="color: #555"
+                href="#"
+                >Privacy</a
+              >
+              <a
+                class="hover:underline decoration-[0.5px] transition-all duration-200 font-label-mono text-label-mono uppercase"
+                style="color: #555"
+                href="#"
+                >Terms</a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="mt-16 px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto pt-8 border-t flex flex-col md:flex-row justify-between gap-4"
+          style="border-color: #1a1a1a"
+        >
+          <span
+            class="font-label-mono text-label-mono uppercase"
+            style="color: #333"
+            >Built with the same blueprint we sell</span
+          >
+          <span
+            class="font-label-mono text-label-mono uppercase"
+            style="color: #333"
+            >© 2025 RIKXEL. ALL RIGHTS RESERVED.</span
+          >
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
