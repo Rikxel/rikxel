@@ -9,7 +9,16 @@ document.addEventListener("DOMContentLoaded", () => {
   initFaqAccordion();
   initSmoothScrollBindings();
   initContactFormEngine();
+  initDynamicYear();
 });
+
+/**
+ * Keep the footer copyright year current automatically.
+ */
+function initDynamicYear() {
+  const yearEl = document.getElementById("current-year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+}
 
 /**
  * 1. Hero Orb Animation Engine
@@ -23,7 +32,7 @@ function initHeroOrb() {
   function update() {
     const r = hero.getBoundingClientRect();
     const p = Math.min(Math.max(-r.top / r.height, 0), 1);
-    orb.style.right = (5 - p * 20) + "%";
+    orb.style.right = 5 - p * 20 + "%";
   }
 
   requestAnimationFrame(function tick() {
@@ -42,11 +51,14 @@ function initScrollEngine() {
   const nav = document.getElementById("site-nav");
   if (!orb || !sentinel || !nav) return;
 
-  let cur = 50, tgt = 50, raf;
+  let cur = 50,
+    tgt = 50,
+    raf;
   const LERP = 0.07; // Smooth tracking configuration rate
 
   function tick() {
-    const sPast = sentinel.getBoundingClientRect().top < window.innerHeight * 0.6;
+    const sPast =
+      sentinel.getBoundingClientRect().top < window.innerHeight * 0.6;
     document.body.classList.toggle("past-dark", sPast);
     nav.classList.toggle("dark-nav", sPast);
 
@@ -67,7 +79,7 @@ function initScrollEngine() {
   }
 
   raf = requestAnimationFrame(tick);
-  
+
   // Clean execution pipeline loop if page loses focus
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) cancelAnimationFrame(raf);
@@ -88,7 +100,7 @@ function initIntersectionObservers() {
         }
       });
     },
-    { threshold: 0.08 }
+    { threshold: 0.08 },
   );
   document.querySelectorAll(".reveal").forEach((el) => revealObs.observe(el));
 }
@@ -108,8 +120,10 @@ function initFaqAccordion() {
     const isOpen = currentItem.classList.contains("open");
 
     // Close open context models
-    document.querySelectorAll(".faq-item.open").forEach((i) => i.classList.remove("open"));
-    
+    document
+      .querySelectorAll(".faq-item.open")
+      .forEach((i) => i.classList.remove("open"));
+
     // Toggle structural instance status
     if (!isOpen) {
       currentItem.classList.add("open");
@@ -127,10 +141,10 @@ function initSmoothScrollBindings() {
   const triggerElements = [
     document.getElementById("nav-cta-btn"),
     document.getElementById("hero-cta-btn"),
-    ...document.querySelectorAll(".tier-cta-action-btn")
+    ...document.querySelectorAll(".tier-cta-action-btn"),
   ];
 
-  triggerElements.forEach(el => {
+  triggerElements.forEach((el) => {
     if (!el) return;
     el.addEventListener("click", () => {
       targetContact.scrollIntoView({ behavior: "smooth" });
@@ -138,22 +152,28 @@ function initSmoothScrollBindings() {
   });
 
   // Inertial momentum wheel wrapper logic (Desktop instances only)
-  if ("ontouchstart" in window) return; 
-  let vel = 0, pos = window.scrollY;
+  if ("ontouchstart" in window) return;
+  let vel = 0,
+    pos = window.scrollY;
 
   window.addEventListener("scroll", () => {
     if (Math.abs(vel) < 1) pos = window.scrollY;
   });
 
-  window.addEventListener("wheel", (e) => {
-    e.preventDefault();
-    vel += e.deltaY * 0.6;
-  }, { passive: false });
+  window.addEventListener(
+    "wheel",
+    (e) => {
+      e.preventDefault();
+      vel += e.deltaY * 0.6;
+    },
+    { passive: false },
+  );
 
   (function wheelTick() {
     vel *= 0.88;
     if (Math.abs(vel) < 0.1) vel = 0;
-    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const maxScroll =
+      document.documentElement.scrollHeight - window.innerHeight;
     pos = Math.max(0, Math.min(pos + vel, maxScroll));
     window.scrollTo(0, pos);
     requestAnimationFrame(wheelTick);
@@ -161,7 +181,7 @@ function initSmoothScrollBindings() {
 }
 
 /**
- * 6. Contact Form Processing Hooks
+ * 7. Contact Form Processing Hooks
  * Setup ready for future pipeline hooks (API submissions, database connections, etc.)
  */
 function initContactFormEngine() {
@@ -170,10 +190,10 @@ function initContactFormEngine() {
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    
+
     const btn = document.getElementById("submit-btn");
     const successBlock = document.getElementById("form-success");
-    
+
     btn.textContent = "SENDING...";
     btn.disabled = true;
 
